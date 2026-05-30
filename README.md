@@ -1,2 +1,19 @@
-# palakshi310-cmd
+# 💫 About Me:
+# 👋 Hi, I'm Akshita Pal<br><br>I am a passionate **Postgraduate Student (MCA)** focused on **Backend Software Development** and **Data Analysis**. I love solving complex problems, working with databases, and building robust web applications.<br><br>---<br><br>### 🛠️ Tech Stack & Tools<br><br>* **Programming Languages:** Java, C, SQL,C++, Python <br>* **Web Development:** Java Servlets, JSP, HTML5, CSS3, JavaScript<br>* **Databases:** MySQL<br>* **Tools & Platforms:** Git, GitHub, VS Code<br><br>---<br><br>### 🚀 Projects & Experience<br><br>* **Backend & Web Development:** Developed dynamic web applications utilizing Java Servlets, JSP, and MySQL for robust backend management.<br>* **Data Structures & Algorithms:** Proficient in implementing core DSA concepts (Linked Lists, Sorting Algorithms like Quick Sort, and Graph Traversals like BFS/DFS).<br>* **Academic Highlights:** Active participant in technical events, including a poster-making competition at IIT.<br><br>---<br><br>### 📊 GitHub Stats<br><br>* 🔭 I’m currently working on enhancing my backend development portfolio.<br>* 🌱 I’m continuously learning advanced Java, framework ecosystems, and data analysis tools.<br>* 💬 Ask me about: Core Java, DSA, C<br>* ⚡ Fun Fact: When I'm not coding, I express my creativity through scripting, vlogging, and poetry!<br><br>---<br><br>### 🤝 Connect with Me<br>* **LinkedIn:** [https://www.linkedin.com/in/akshita-pal-54a65638b]<br>
+
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/akshita-pal-54a65638b) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@Akshita_pal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:palakshi310@gmail.com) 
+
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Palakshi310-cmd&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Palakshi310-cmd&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Palakshi310-cmd&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=Palakshi310-cmd&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
